@@ -223,7 +223,7 @@
 
     .btn-footer-quote {
       display: inline-block;
-      background: var(--safety-orange);
+      background: #b84a00;
       color: #fff;
       font-family: 'Oswald', sans-serif;
       text-transform: uppercase;
@@ -236,7 +236,7 @@
     }
 
     .btn-footer-quote:hover {
-      background: #e85e12;
+      background: #963c00;
       transform: translateY(-2px);
       color: #fff;
     }
@@ -250,41 +250,69 @@
       color: rgba(255,255,255,0.4);
     }
 
+    .section-eyebrow.eyebrow-large {
+  font-size: 1.50rem;
+}
+.workers-section .section-eyebrow {
+      color: #b84a00;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-align: center;
+      display: block;
+      margin-bottom: 8px;
+    }
   </style>
 </head>
 
 <body>
 
 <!-- NAVBAR -->
-<nav class="navbar navbar-expand-lg navbar-dark navbar-glass">
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
   <div class="container">
-
+    
     <a class="navbar-brand d-flex align-items-center fw-bold" href="/">
-      <img src="{{ url_for('static', filename='images/testrod.png') }}" style="height:40px; margin-right:8px;">
-      <img src="{{ url_for('static', filename='images/testuncle.png') }}" style="height:40px; margin-right:10px;">
+      <img src="/static/images/testrod.png" alt="" style="height: 44px; margin-right: 12px;">
+      <img src="/static/images/testuncle.png" alt="" style="height: 44px; margin-right: 12px;">
       <span class="fs-6">A.G Concrete / Golden Plasters LLC</span>
-    </a>
+  </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navbarNav" aria-controls="navbarNav"
+              aria-expanded="false" aria-label="Menu">
+          <span class="navbar-toggler-icon"></span>
+      </button>
 
-    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-      <span class="navbar-toggler-icon"></span>
-    </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
 
-    <div class="collapse navbar-collapse" id="navbarNav">
-      <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link" href="/book">Book Appointment</a></li>
-        <li class="nav-item"><a class="nav-link" href="/gallery">Our Work</a></li>
-        <li class="nav-item"><a class="nav-link" href="/contact">Free Estimate</a></li>
-        <li class="nav-item"><a class="nav-link" href="/uncle">Exterior Services</a></li>
-        <li class="nav-item"><a class="nav-link active" href="/aboutus">About Us</a></li>
-      </ul>
-    </div>
+              <li class="nav-item">
+                  <a class="nav-link" href="/">Home</a>
+              </li>
 
+              <li class="nav-item">
+                  <a class="nav-link" href="/gallery">Concrete Work</a>
+              </li>
+
+              <li class="nav-item">
+                  <a class="nav-link" href="/uncle">Exterior Services</a>
+              </li>
+
+              <li class="nav-item">
+                  <a class="nav-link" href="/contact">Contact</a>
+              </li>
+              
+              <li class="nav-item">
+                  <a class="nav-link" href="/aboutus">About Us</a>
+              </li>
+
+
+          </ul>
+      </div>
   </div>
 </nav>
-
 <!-- HERO -->
 <div class="hero">
-  <span class="section-eyebrow">Who We Are</span>
+  <span class="section-eyebrow eyebrow-large">Who We Are</span>
   <h1>About Us</h1>
   <p>Quality concrete work you can trust.</p>
 </div>
@@ -300,7 +328,7 @@
 <div class="workers-section">
   <div class="container">
 
-    <span class="section-eyebrow-dark">Behind the Work</span>
+    <span class="section-eyebrow eyebrow-large">Behide the Work</span>
     <h2 class="text-center mb-4">See the Workers</h2>
 
     <div id="workersCarousel"

@@ -148,7 +148,7 @@
         }
 
         .btn-hero-primary {
-            background: var(--safety-orange);
+            background: #b84a00;
             border: none;
             color: #fff;
             font-family: 'Oswald', sans-serif;
@@ -161,7 +161,7 @@
         }
 
         .btn-hero-primary:hover {
-            background: #e85e12;
+            background: #963c00;
             transform: translateY(-2px);
             color: #fff;
         }
@@ -329,7 +329,7 @@
 
         .btn-footer-quote {
             display: inline-block;
-            background: var(--safety-orange);
+            background: #b84a00;
             color: #fff;
             font-family: 'Oswald', sans-serif;
             text-transform: uppercase;
@@ -341,8 +341,10 @@
             transition: transform 0.15s ease, background 0.15s ease;
         }
 
-        .btn-footer-quote:hover {
-            background: #e85e12;
+        .btn-footer-quote:hover,
+        .btn-footer-quote:focus-visible
+         {
+            background: #963c00;
             transform: translateY(-2px);
             color: #fff;
         }
@@ -353,8 +355,12 @@
             padding-top: 20px;
             text-align: center;
             font-size: 0.8rem;
-            color: rgba(255,255,255,0.4);
+            color: rgba(255,255,255,0.8);
         }
+
+        .section-eyebrow.eyebrow-large {
+  font-size: 1.50rem;
+}
 
     </style>
 
@@ -367,12 +373,13 @@
     <div class="container">
       
       <a class="navbar-brand d-flex align-items-center fw-bold" href="/">
-        <img src="{{ url_for('static', filename='images/testrod.png') }}" style="height:44px; margin-right:8px;">
-        <img src="{{ url_for('static', filename='images/testuncle.png') }}" style="height:44px; margin-right:12px;">
+        <img src="/static/images/testrod.png" alt="" style="height: 44px; margin-right: 12px;">
+        <img src="/static/images/testuncle.png" alt="" style="height: 44px; margin-right: 12px;">
         <span class="fs-6">A.G Concrete / Golden Plasters LLC</span>
     </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarNav">
+                data-bs-target="#navbarNav" aria-controls="navbarNav"
+                aria-expanded="false" aria-label="Menu">
             <span class="navbar-toggler-icon"></span>
         </button>
 
@@ -446,12 +453,12 @@
 <!-- WORK SECTION -->
 <section class="container">
 
-    <span class="section-eyebrow">Our Work</span>
+    <span class="section-eyebrow eyebrow-large">Our Work</span>
     <h2 class="text-center fw-bold mb-5">What We Build</h2>
 
     <div class="row align-items-center mb-5">
         <div class="col-md-6">
-            <img src="{{ url_for('static', filename='images/driveways.png') }}" class="img-fluid rounded shadow">
+            <img src="{{ url_for('static', filename='images/driveways.png') }}" class="img-fluid rounded shadow" alt="Finished concrete driveway">
         </div>
         <div class="col-md-6">
             <h4>Driveways</h4>
@@ -461,7 +468,7 @@
 
     <div class="row align-items-center mb-5 flex-md-row-reverse">
         <div class="col-md-6">
-            <img src="{{ url_for('static', filename='images/sidewalk.png') }}" class="img-fluid rounded shadow">
+            <img src="{{ url_for('static', filename='images/sidewalk.png') }}" class="img-fluid rounded shadow" alt="Finished Concrete Sidewalks">
         </div>
         <div class="col-md-6">
             <h4>SideWalks</h4>
@@ -471,7 +478,7 @@
 
     <div class="row align-items-center mb-5">
         <div class="col-md-6">
-            <img src="{{ url_for('static', filename='images/custom.png') }}" class="img-fluid rounded shadow">
+            <img src="{{ url_for('static', filename='images/custom.png') }}" class="img-fluid rounded shadow" alt="Custom finished Concrete">
         </div>
         <div class="col-md-6">
             <h4>Custom Concrete</h4>
@@ -501,7 +508,7 @@
                 <h5>Get In Touch</h5>
                 <div class="footer-info">
                     <i class="bi bi-telephone-fill"></i>
-                    <a href="tel:+15551234567">(720)609-6656</a>
+                    <a href="tel:+17206096656">(720) 609-6656</a>
                 </div>
                 <div class="footer-info">
                     <i class="bi bi-geo-alt-fill"></i>
@@ -509,7 +516,9 @@
                 </div>
                 <h5 class="mt-4">Follow Us</h5>
                 <div class="footer-socials">
-                    <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                    <a href="https://www.facebook.com/p/AG-concrete-Flatworks-61587717863378/" target="_blank" rel="noopener" aria-label="A.G Concrete on Facebook (opens in a new tab)">
+                        <i class="bi bi-facebook" aria-hidden="true"></i>
+                    </a>
                     <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
                 </div>
             </div>

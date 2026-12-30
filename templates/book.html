@@ -120,7 +120,7 @@
 
         .btn-submit {
             width: 100%;
-            background: var(--safety-orange);
+            background: #b84a00;
             color: #fff;
             border: none;
             padding: 14px;
@@ -134,7 +134,7 @@
         }
 
         .btn-submit:hover {
-            background: #e85e12;
+            background:  #963c00;
             transform: translateY(-2px);
             color: #fff;
         }
@@ -151,6 +151,10 @@
 
         .booking-note i { color: var(--safety-orange); }
 
+        .section-eyebrow.eyebrow-large {
+  font-size: 1.50rem;
+}
+
     </style>
 </head>
 
@@ -159,27 +163,44 @@
 <!-- NAVBAR -->
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
     <div class="container">
-
-        <a class="navbar-brand d-flex align-items-center fw-bold" href="/">
-            <img src="{{ url_for('static', filename='images/testrod.png') }}" style="height:40px; margin-right:8px;">
-            <img src="{{ url_for('static', filename='images/testuncle.png') }}" style="height:40px; margin-right:10px;">
-            <span class="fs-6">A.G Concrete / Golden Plasters LLC</span>
-        </a>
-
-        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      
+      <a class="navbar-brand d-flex align-items-center fw-bold" href="/">
+        <img src="/static/images/testrod.png" alt="" style="height: 44px; margin-right: 12px;">
+        <img src="/static/images/testuncle.png" alt="" style="height: 44px; margin-right: 12px;">
+        <span class="fs-6">A.G Concrete / Golden Plasters LLC</span>
+    </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav"
+                aria-expanded="false" aria-label="Menu">
             <span class="navbar-toggler-icon"></span>
         </button>
 
         <div class="collapse navbar-collapse" id="navbarNav">
             <ul class="navbar-nav ms-auto">
-                <li class="nav-item"><a class="nav-link" href="/book">Book Appointment</a></li>
-                <li class="nav-item"><a class="nav-link" href="/gallery">Our Work</a></li>
-                <li class="nav-item"><a class="nav-link" href="/contact">Free Estimate</a></li>
-                <li class="nav-item"><a class="nav-link" href="/uncle">Exterior Services</a></li>
-                <li class="nav-item"><a class="nav-link" href="/aboutus">About Us</a></li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/gallery">Concrete Work</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/uncle">Exterior Services</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/contact">Contact</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="/aboutus">About Us</a>
+                </li>
+
+
             </ul>
         </div>
-
     </div>
 </nav>
 
@@ -188,21 +209,22 @@
 <div class="container">
     <div class="booking-wrap">
 
-        <span class="section-eyebrow">Schedule Your Project</span>
+        <span class="section-eyebrow eyebrow-large">Schedule Your Project</span>
         <h1 class="booking-title">Book a Concrete Service</h1>
         <p class="booking-subtitle">Fill out the form below and our team will confirm your appointment.</p>
 
         <div class="booking-card">
             <form method="POST">
 
-                <label class="form-label">Full Name</label>
-                <input type="text" name="name" placeholder="John Doe" class="form-control" required>
+                
+                <label for="name" class="form-label">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" class="form-control" autocomplete="name" required>
 
-                <label class="form-label">Email</label>
-                <input type="email" name="email" placeholder="you@example.com" class="form-control" required>
+                <label for="email" class="form-label">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" class="form-control" autocomplete="email" required>
 
-                <label class="form-label">Phone Number</label>
-                <input type="text" name="phone" placeholder="(555) 123-4567" class="form-control" required>
+                <label for="phone" class="form-label">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567" class="form-control" autocomplete="tel" required>
 
                 <label class="form-label">Service</label>
                 <select name="service" class="form-select">
